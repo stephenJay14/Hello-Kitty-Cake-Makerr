@@ -1,0 +1,6 @@
+{
+  "name": "Hello Kitty Cake Maker",
+  "description": "A delightful, interactive full-stack boutique bakery game where you can bake cute cakes, craft pastel macarons, assemble boba tea, and get adorable tasting reviews from Hello Kitty and her friends!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
